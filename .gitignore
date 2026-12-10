@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Node / Web dependencies
+node_modules/
+web/node_modules/
+
+# OS / Editor
+.DS_Store
+*.log

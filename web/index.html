@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASTRION — CBSE Physics 3D Interactive Lab (Classes 6–12)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top ASTRION Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-orb">
+          <span class="orb-ring"></span>
+          <span class="orb-core"></span>
+        </div>
+        <div>
+          <div class="brand-title">ASTRION <span class="badge">CBSE 6–12</span></div>
+          <div class="brand-sub">Blender 3D Physics Simulations • NCERT Aligned</div>
+        </div>
+      </div>
+
+      <nav class="grade-nav" id="gradeNav" aria-label="CBSE Grades"></nav>
+
+      <div class="topbar-actions">
+        <div class="xp-pill" id="xpPill" title="Earn XP from CBSE quizzes, Planet Creator & Physics Arcade missions!">
+          <span class="xp-rank" id="xpRank">Space Cadet</span>
+          <span class="xp-score" id="xpScore">0 XP</span>
+        </div>
+        <button class="btn-tts" id="readAloudBtn" type="button" title="Listen to chapter summary">
+          Read Aloud
+        </button>
+        <button class="btn-assistant" id="toggleAssistantBtn" type="button">
+          Space Assistant
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="workspace">
+      <!-- Left: Interactive Blender 3D Viewport (or Arcade Arena) -->
+      <section class="viewport-pane">
+        <div class="viewport-header">
+          <div>
+            <span class="ncert-pill" id="ncertTag">NCERT Class 6</span>
+            <h1 id="chapterTitle">Light, Shadows & Reflections</h1>
+            <p class="chapter-tagline" id="chapterTagline"></p>
+          </div>
+          <div class="model-badge" id="modelBadge">Blender GLB • Live 3D</div>
+        </div>
+
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="threeCanvas"></canvas>
+
+          <!-- Arcade Interactive 2D Simulation Canvas (visible in Physics Arcade mode) -->
+          <canvas id="arcadeCanvas" class="hidden"></canvas>
+
+          <div class="loading-overlay" id="loadingOverlay">
+            <div class="spinner"></div>
+            <span>Loading Blender 3D Simulation...</span>
+          </div>
+
+          <!-- Floating Formula Strip -->
+          <div class="formula-hud" id="formulaHud"></div>
+
+          <!-- 3D Click-to-Inspect Callout Card -->
+          <div class="inspect-callout hidden" id="inspectCallout">
+            <div class="inspect-head">
+              <span class="inspect-tag">3D OBJECT INSPECTOR</span>
+              <button id="closeInspectBtn" class="inspect-close" type="button">×</button>
+            </div>
+            <h4 id="inspectTitle">Object</h4>
+            <p id="inspectDesc">Click any object in the 3D scene to inspect its CBSE physics concept.</p>
+          </div>
+
+          <!-- 3D Viewport Controls -->
+          <div class="viewer-controls" id="viewerControls">
+            <button id="playPauseBtn" class="ctrl-btn primary" type="button">Pause</button>
+            <label class="speed-control">
+              <span>Speed</span>
+              <input id="speedSlider" type="range" min="0.2" max="2.5" step="0.1" value="1.0" />
+              <span id="speedVal">1.0×</span>
+            </label>
+            <button id="autoRotateBtn" class="ctrl-btn" type="button">Auto-Orbit: Off</button>
+            <button id="resetCamBtn" class="ctrl-btn" type="button">Reset View</button>
+          </div>
+
+          <div class="viewer-hint" id="viewerHint">Drag to rotate • Scroll to zoom • Click any 3D object to inspect!</div>
+        </div>
+      </section>
+
+      <!-- Right: CBSE Textbook Companion -->
+      <aside class="companion-pane">
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" data-tab="learn" type="button">Textbook Notes</button>
+          <button class="tab-btn" data-tab="lab" type="button">Fun Experiment</button>
+          <button class="tab-btn" data-tab="quiz" type="button">CBSE Quiz (15)</button>
+        </div>
+
+        <div class="tab-content" id="tabLearn">
+          <div id="conceptsList" class="concepts-stack"></div>
+          <div id="solvedExampleCard" class="solved-card"></div>
+          <div id="examTipsCard" class="tips-card"></div>
+          <div class="fun-fact-card">
+            <div class="fun-fact-label">DID YOU KNOW?</div>
+            <p id="funFactText"></p>
+          </div>
+        </div>
+
+        <div class="tab-content hidden" id="tabLab">
+          <div id="labContainer"></div>
+        </div>
+
+        <div class="tab-content hidden" id="tabQuiz">
+          <div id="quizContainer"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- ASTRION Space Physics Assistant Drawer -->
+  <aside class="assistant-drawer hidden" id="assistantDrawer" aria-label="Space Physics Assistant">
+    <div class="assistant-header">
+      <div>
+        <div class="assistant-title">ASTRION Space Assistant</div>
+        <div class="assistant-sub">Instant NCERT Physics Q&amp;A (Classes 6–12)</div>
+      </div>
+      <button id="closeAssistantBtn" class="icon-close" type="button" aria-label="Close Assistant">×</button>
+    </div>
+    <div class="assistant-chips" id="assistantChips"></div>
+    <div class="assistant-messages" id="assistantMessages">
+      <div class="msg bot">
+        Hi! Ask any CBSE Physics question from Class 6 to 12—like <em>"Why is house wiring in parallel?"</em>, <em>"Why is weight different on the Moon?"</em>, or <em>"How do Hydrogen atoms emit colored light?"</em>
+      </div>
+    </div>
+    <form class="assistant-form" id="assistantForm">
+      <input id="assistantInput" type="text" placeholder="Ask a physics question (e.g., ohm, echo, prism, bohr)..." autocomplete="off" />
+      <button type="submit">Ask</button>
+    </form>
+  </aside>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

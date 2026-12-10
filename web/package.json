@@ -1,0 +1,11 @@
+{
+  "name": "astrion-cbse-physics",
+  "version": "1.0.0",
+  "description": "ASTRION CBSE Physics Class 6-12 Interactive 3D Learning Platform powered by Blender & Three.js",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  },
+  "dependencies": {
+    "three": "^0.181.2"
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "grades": [
+    {
+      "id": "class6",
+      "gradeLabel": "Class 6",
+      "ncertBook": "NCERT Class 6 Science — Ch. 10, 11, 12 & 13",
+      "chapterTitle": "Light, Shadows, Motion, Circuits & Magnets",
+      "tagline": "Discover why light travels in straight lines, how eclipses form shadows, and how circuits & magnets work!",
+      "accentColor": "#f59e0b",
+      "modelUrl": "./assets/models/cbse_06_shadows_eclipse.glb",
+      "cameraPos": [0, 4.5, 13.5],
+      "cameraTarget": [0, 0.2, 0],
+      "formulas": [
+        { "label": "Rectilinear Light", "expr": "Light travels in straight lines" },
+        { "label": "Length Conversion", "expr": "1 m = 100 cm = 1000 mm" },
+        { "label": "Shadow Needs", "expr": "Source + Opaque Object + Screen" },
+        { "label": "Umbra vs Penumbra", "expr": "Umbra = Total Dark | Penumbra = Partial" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 11: Transparent, Translucent & Opaque Objects",
+          "body": "Transparent objects (clear glass, air) let all light pass through. Translucent objects (butter paper, frosted glass) allow partial light and cast faint blurry shadows. Opaque objects (wood, metal, Moon) block light completely and form crisp dark shadows."
+        },
+        {
+          "title": "Ch. 11: Umbra, Penumbra & Pinhole Camera",
+          "body": "Because light travels in straight lines (rectilinear propagation), rays crossing a tiny pinhole form an inverted (upside-down) real image. In cosmic eclipses, the dark inner shadow cone is the Umbra (total eclipse) and the lighter outer cone is the Penumbra (partial eclipse)."
+        },
+        {
+          "title": "Ch. 10: Motion & Measurement of Distances",
+          "body": "The SI unit of length is the metre (m). Objects exhibit Rectilinear motion (car on a straight road), Circular motion (ceiling fan blades), or Periodic motion (swinging pendulum, guitar strings)."
+        },
+        {
+          "title": "Ch. 12 & 13: Electric Circuits & Magnets",
+          "body": "An electric cell converts chemical energy to electrical energy; current flows in a closed circuit from positive (+) to negative (−) terminal. Magnets have two inseparable poles (North & South)—like poles repel and unlike poles attract."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Numerical: Unit Conversion & Speed",
+        "given": "Distance between Radha's home and school = 3,250 m.",
+        "formula": "1 km = 1,000 m",
+        "steps": "Divide metres by 1,000: 3,250 ÷ 1,000 = 3.25 km.",
+        "answer": "3.25 km"
+      },
+      "examTips": [
+        "Always write that a shadow is ALWAYS dark/black regardless of the color of the opaque object!",
+        "A pinhole camera creates an upside-down (inverted) image, whereas a plane mirror creates an upright, laterally inverted image.",
+        "Repulsion is the surest test for magnetism (because a magnet can attract both an opposite pole AND an unmagnetized iron bar)."
+      ],
+      "funFact": "A pinhole camera works naturally under shady trees! The tiny gaps between leaves act like hundreds of pinhole cameras, projecting round images of the Sun onto the ground—and crescent shapes during a solar eclipse!",
+      "labType": "shadows",
+      "inspectables": {
+        "C6_Sun": { "title": "Luminous Light Source (Sun)", "desc": "Emits its own light radially in straight lines (rectilinear propagation)." },
+        "C6_Moon": { "title": "Opaque Obstacle (Moon)", "desc": "Blocks sunlight completely, casting both an Umbra and Penumbra cone." },
+        "C6_Earth": { "title": "Projection Screen (Earth)", "desc": "Where the Umbra touches Earth, observers witness a Total Solar Eclipse!" },
+        "C6_UmbraCone": { "title": "Umbra Cone (Total Shadow)", "desc": "Region where ALL direct light rays from the Sun are blocked by the Moon." },
+        "C6_PenumbraCone": { "title": "Penumbra Cone (Partial Shadow)", "desc": "Outer lighter shadow where only part of the Sun is blocked." }
+      },
+      "quiz": [
+        { "topic": "Light", "difficulty": "Concept", "q": "Which type of object casts the sharpest, darkest shadow?", "options": ["Transparent glass", "Opaque wooden ball", "Translucent butter paper", "Clear air"], "answer": 1, "explain": "Opaque objects block all light rays from passing through, forming a crisp dark shadow." },
+        { "topic": "Shadows", "difficulty": "Concept", "q": "What is the darkest central region of a shadow called during an eclipse?", "options": ["Corona", "Penumbra", "Umbra", "Refraction"], "answer": 2, "explain": "The Umbra is the inner cone where the light source is completely blocked." },
+        { "topic": "Optics", "difficulty": "Application", "q": "Why does a pinhole camera produce an upside-down image?", "options": ["Gravity pulls light down", "Light travels in straight lines and rays cross", "Air bends the image", "Mirrors flip it"], "answer": 1, "explain": "Rectilinear propagation causes rays from the top of an object to pass downward through the pinhole." },
+        { "topic": "Light", "difficulty": "Concept", "q": "If a red ball is placed in front of a torch, what color will its shadow be on a white wall?", "options": ["Red", "Dark/Black", "Orange", "White"], "answer": 1, "explain": "A shadow is simply the absence of light, so it is always dark regardless of the object's color." },
+        { "topic": "Light", "difficulty": "Concept", "q": "Which of the following is a non-luminous object?", "options": ["The Sun", "Burning candle", "The Moon", "Glowworm"], "answer": 2, "explain": "The Moon does not emit its own light; it only reflects sunlight." },
+        { "topic": "Motion", "difficulty": "Numerical", "q": "The distance between two stations is 4,500 m. Express it in kilometres.", "options": ["0.45 km", "4.5 km", "45 km", "450 km"], "answer": 1, "explain": "1 km = 1,000 m, so 4,500 / 1,000 = 4.5 km." },
+        { "topic": "Motion", "difficulty": "Concept", "q": "The motion of the needle of a sewing machine is an example of:", "options": ["Circular motion", "Periodic motion", "Random motion", "Rotational motion"], "answer": 1, "explain": "The needle moves up and down repeatedly in equal intervals of time (periodic motion)." },
+        { "topic": "Motion", "difficulty": "Numerical", "q": "How many millimetres make 1 metre?", "options": ["10 mm", "100 mm", "1,000 mm", "10,000 mm"], "answer": 2, "explain": "1 m = 100 cm and 1 cm = 10 mm, so 1 m = 1,000 mm." },
+        { "topic": "Electricity", "difficulty": "Concept", "q": "Which material is an electrical insulator?", "options": ["Copper wire", "Aluminium foil", "Rubber glove", "Iron nail"], "answer": 2, "explain": "Rubber does not allow electric current to flow through it, making it an insulator." },
+        { "topic": "Electricity", "difficulty": "Concept", "q": "In a closed electric circuit, conventional current flows from:", "options": ["Negative to positive terminal", "Positive to negative terminal", "Middle to ends", "Switch to air"], "answer": 1, "explain": "By convention, current flows out of the positive (+) terminal and back into the negative (−) terminal." },
+        { "topic": "Electricity", "difficulty": "Concept", "q": "Which part of a bulb glows when electric current passes through it?", "options": ["Glass cover", "Metal base", "Thin tungsten filament", "Plastic holder"], "answer": 2, "explain": "The thin coiled filament heats up and emits light when current flows." },
+        { "topic": "Magnets", "difficulty": "Concept", "q": "What happens when the North pole of one bar magnet is brought near the North pole of another?", "options": ["They attract", "They repel", "Nothing happens", "Both lose magnetism"], "answer": 1, "explain": "Like magnetic poles (N–N or S–S) always repel each other." },
+        { "topic": "Magnets", "difficulty": "Application", "q": "If you break a bar magnet into two equal halves, how many poles will each piece have?", "options": ["1 pole each", "2 poles each (North and South)", "No poles", "4 poles"], "answer": 1, "explain": "Magnetic poles always exist in pairs; breaking a magnet creates two smaller complete magnets." },
+        { "topic": "Magnets", "difficulty": "Concept", "q": "Which is the surest test to check if a metal bar is a true magnet?", "options": ["Attraction to iron", "Repulsion with another magnet", "Color of the bar", "Weight of the bar"], "answer": 1, "explain": "A magnet attracts both opposite poles and plain iron, but only another magnet can repel it." },
+        { "topic": "Reflections", "difficulty": "Application", "q": "In a plane mirror, your right hand appears as the left hand of your image. This is called:", "options": ["Dispersion", "Lateral inversion", "Refraction", "Diffraction"], "answer": 1, "explain": "Left–right reversal in a plane mirror is known as lateral inversion." }
+      ]
+    },
+    {
+      "id": "class7",
+      "gradeLabel": "Class 7",
+      "ncertBook": "NCERT Class 7 Science — Ch. 4, 13, 14 & 15",
+      "chapterTitle": "Motion, Time, Heat, Electromagnets & Mirrors",
+      "tagline": "Master periodic pendulum motion, heat transfer, electromagnets, and Newton's rainbow disc!",
+      "accentColor": "#14b8a6",
+      "modelUrl": "./assets/models/cbse_07_pendulum_motion.glb",
+      "cameraPos": [0, 2.2, 10.5],
+      "cameraTarget": [0, 0.0, 0],
+      "formulas": [
+        { "label": "Time Period", "expr": "T = 2π × √(L / g)" },
+        { "label": "Speed", "expr": "v = Distance / Time" },
+        { "label": "Temp Conversion", "expr": "K = °C + 273.15" },
+        { "label": "Frequency", "expr": "f = 1 / T (Hz)" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 13: Simple Pendulum & Periodic Motion",
+          "body": "A simple pendulum consists of a heavy metallic bob suspended from a rigid support by a light string. One complete oscillation is A → B → A. Its Time Period T = 2π√(L/g) depends ONLY on string length L and gravity g—NOT on the bob's mass!"
+        },
+        {
+          "title": "Ch. 13: Distance–Time Graphs & Speed",
+          "body": "A straight inclined line on a Distance–Time graph represents uniform motion (constant speed). The steeper the slope, the greater the speed. A horizontal line parallel to the time axis means the object is at rest."
+        },
+        {
+          "title": "Ch. 4: Heat Transfer (Conduction, Convection, Radiation)",
+          "body": "Heat flows from hotter to colder objects. Solids transfer heat via Conduction, fluids (liquids & gases, e.g., sea breeze) via Convection, and the Sun's heat reaches Earth through empty space via Radiation."
+        },
+        {
+          "title": "Ch. 14 & 15: Heating/Magnetic Effects & Spherical Mirrors",
+          "body": "Current in a coil creates an electromagnet (used in electric bells and cranes). Concave mirrors converge light (used by dentists and headlights), while convex mirrors give a wide rear-view in cars. A spinning Newton's Disc merges 7 colors into white!"
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Numerical: Pendulum & Speed",
+        "given": "A pendulum takes 32 seconds to complete 20 oscillations.",
+        "formula": "Time Period T = Total Time / Number of Oscillations",
+        "steps": "T = 32 s ÷ 20 = 1.6 s. Frequency f = 1 / 1.6 = 0.625 Hz.",
+        "answer": "T = 1.6 seconds (f = 0.625 Hz)"
+      },
+      "examTips": [
+        "In CBSE Class 7 exams, remember: changing the mass of the pendulum bob has ZERO effect on the time period!",
+        "Clinical thermometer range is 35°C to 42°C (normal human body temperature = 37°C / 98.6°F).",
+        "Plane and convex mirrors ALWAYS form virtual, erect images; only a concave mirror can form a real, inverted image."
+      ],
+      "funFact": "Galileo discovered isochronism (constant pendulum period) at age 19 in Pisa Cathedral by timing a swinging bronze chandelier against his own pulse!",
+      "labType": "pendulum",
+      "inspectables": {
+        "C7_Bob": { "title": "Metallic Pendulum Bob", "desc": "Oscillates under restoring gravity; remarkably, its mass does not change the time period T!" },
+        "C7_String": { "title": "Suspension Length (L)", "desc": "Increasing length L increases time period T proportional to √L." },
+        "C7_SwingArc": { "title": "Oscillation Arc", "desc": "Path between the two extreme turning points where kinetic energy momentarily becomes zero." },
+        "C7_EqLine": { "title": "Mean (Equilibrium) Position", "desc": "Lowest vertical position where the bob moves at maximum speed!" }
+      },
+      "quiz": [
+        { "topic": "Motion & Time", "difficulty": "Numerical", "q": "If a pendulum completes 20 oscillations in 40 seconds, what is its Time Period?", "options": ["0.5 s", "2.0 s", "20 s", "800 s"], "answer": 1, "explain": "T = Total Time / Oscillations = 40 / 20 = 2.0 s." },
+        { "topic": "Pendulum", "difficulty": "Concept", "q": "What happens if you double the mass of the pendulum bob without changing length?", "options": ["Swings twice as fast", "Swings half as fast", "Time period stays the same", "Stops swinging"], "answer": 2, "explain": "T = 2π√(L/g) is independent of the bob's mass." },
+        { "topic": "Motion & Time", "difficulty": "Concept", "q": "What is the SI unit of speed?", "options": ["km/h", "m/s", "cm/min", "m/s²"], "answer": 1, "explain": "Distance in metres (m) divided by time in seconds (s) gives m/s." },
+        { "topic": "Motion & Time", "difficulty": "Numerical", "q": "A car moves at 54 km/h. What is its speed in m/s?", "options": ["10 m/s", "15 m/s", "20 m/s", "54 m/s"], "answer": 1, "explain": "Multiply km/h by 5/18: 54 × (5/18) = 15 m/s." },
+        { "topic": "Graphs", "difficulty": "Concept", "q": "On a Distance–Time graph, a horizontal straight line parallel to the time axis indicates:", "options": ["High speed", "Uniform acceleration", "Object is at rest", "Backward motion"], "answer": 2, "explain": "Distance does not change as time passes, meaning speed is zero (at rest)." },
+        { "topic": "Heat", "difficulty": "Concept", "q": "How does heat from the Sun reach the Earth through the vacuum of space?", "options": ["Conduction", "Convection", "Radiation", "Evaporation"], "answer": 2, "explain": "Radiation does not require any material medium to transfer heat." },
+        { "topic": "Heat", "difficulty": "Concept", "q": "Sea breeze blows during the daytime in coastal areas primarily due to:", "options": ["Conduction", "Convection currents", "Reflection", "Magnetism"], "answer": 1, "explain": "Warm air rises over land and cooler air from the sea flows in to replace it via convection." },
+        { "topic": "Heat", "difficulty": "Concept", "q": "What is the normal temperature of a healthy human body in Celsius?", "options": ["35 °C", "37 °C", "40 °C", "98.6 °C"], "answer": 1, "explain": "Normal human body temperature is 37 °C (equivalent to 98.6 °F)." },
+        { "topic": "Heat", "difficulty": "Application", "q": "Why do we wear light-colored clothes in summer?", "options": ["They absorb more heat", "They reflect most of the incident heat radiation", "They conduct electricity", "They block air"], "answer": 1, "explain": "Light colors are poor absorbers and good reflectors of radiant heat." },
+        { "topic": "Electricity", "difficulty": "Concept", "q": "Which safety device uses a thin wire that melts if excessive current flows?", "options": ["Switch", "Electric fuse", "Battery", "Voltmeter"], "answer": 1, "explain": "A fuse relies on the heating effect of electric current to melt and break the circuit safely." },
+        { "topic": "Electricity", "difficulty": "Concept", "q": "An electric bell works on which principle?", "options": ["Chemical effect of current", "Magnetic effect of current (electromagnet)", "Refraction", "Gravity"], "answer": 1, "explain": "Current through the coil turns the iron core into an electromagnet that pulls the striker." },
+        { "topic": "Electricity", "difficulty": "Application", "q": "How can you increase the strength of an electromagnet?", "options": ["Use plastic core", "Increase number of coil turns and current", "Remove the battery", "Use shorter wires only"], "answer": 1, "explain": "More coil turns and higher current produce a stronger magnetic field." },
+        { "topic": "Light", "difficulty": "Application", "q": "Which type of mirror is used as a rear-view mirror in vehicles to see a wide area behind?", "options": ["Concave mirror", "Plane mirror", "Convex mirror", "Cylindrical mirror"], "answer": 2, "explain": "Convex mirrors always form erect, diminished images with a wider field of view." },
+        { "topic": "Light", "difficulty": "Application", "q": "Which mirror do dentists use to see an enlarged image of teeth?", "options": ["Convex mirror", "Concave mirror", "Plane mirror", "Glass slab"], "answer": 1, "explain": "When an object is placed close to a concave mirror (within F), it forms an enlarged virtual image." },
+        { "topic": "Light", "difficulty": "Concept", "q": "When Newton's seven-colored disc spins rapidly, what color does it appear?", "options": ["Black", "Brown", "White", "Violet"], "answer": 2, "explain": "Persistence of vision blends the seven rainbow colors into white light." }
+      ]
+    },
+    {
+      "id": "class8",
+      "gradeLabel": "Class 8",
+      "ncertBook": "NCERT Class 8 Science — Ch. 11, 12, 13, 16 & 17",
+      "chapterTitle": "Solar System, Force, Pressure, Friction & Sound",
+      "tagline": "Orbit the Sun in 3D, test Force vs Pressure, explore friction & sound waves, and master reflection!",
+      "accentColor": "#2563eb",
+      "modelUrl": "./assets/models/cbse_08_solar_system.glb",
+      "cameraPos": [0, 14.5, 22.0],
+      "cameraTarget": [0, 0, 0],
+      "formulas": [
+        { "label": "Kepler's 3rd Law", "expr": "T² ∝ a³" },
+        { "label": "Pressure", "expr": "P = Force / Area (Pa)" },
+        { "label": "Reflection Law", "expr": "∠i = ∠r" },
+        { "label": "Light Year", "expr": "1 ly ≈ 9.46 × 10¹² km" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 17: Stars, Planets, Asteroid Belt & Habitable Zone",
+          "body": "Our Solar System has 8 planets orbiting the Sun. Mercury, Venus, Earth, and Mars are dense rocky inner planets; beyond the Asteroid Belt lie the massive outer gas/ice giants (Jupiter, Saturn, Uranus, Neptune). Earth's 23.4° axial tilt gives us seasons."
+        },
+        {
+          "title": "Ch. 11: Force, Contact/Non-Contact Forces & Pressure",
+          "body": "A force is a push or pull (SI unit: Newton). Gravitational, electrostatic, and magnetic forces act at a distance (non-contact). Pressure P = F/A (Pascal): sharp knives and broad school-bag straps work by changing contact area!"
+        },
+        {
+          "title": "Ch. 12: Friction — Necessary Evil",
+          "body": "Friction opposes relative motion between surfaces due to microscopic interlocking. Rolling friction < Sliding friction < Static friction. Ball bearings replace sliding with rolling to reduce wear."
+        },
+        {
+          "title": "Ch. 13 & 16: Sound Waves & Laws of Reflection",
+          "body": "Sound is produced by vibrations and needs a medium (cannot travel in vacuum). Loudness depends on Amplitude; Pitch depends on Frequency (Hz). In Light (Ch. 16), Angle of Incidence always equals Angle of Reflection (∠i = ∠r)."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Numerical: Pressure on a Brick",
+        "given": "A force of 120 N acts perpendicular to a surface of area 0.04 m².",
+        "formula": "Pressure P = Force / Area",
+        "steps": "P = 120 N ÷ 0.04 m² = 3,000 N/m².",
+        "answer": "3,000 Pa (Pascals)"
+      },
+      "examTips": [
+        "Remember: Audible range for humans is 20 Hz to 20,000 Hz (20 kHz).",
+        "Atmospheric pressure at sea level is huge (~101.3 kPa), balanced by our body's internal blood pressure.",
+        "Venus appears as the brightest 'Morning/Evening Star' because its thick CO₂ clouds reflect ~70% of sunlight."
+      ],
+      "funFact": "Saturn's average density (0.687 g/cm³) is less than liquid water (1.0 g/cm³)—meaning if you had a cosmic bathtub big enough, Saturn would float!",
+      "labType": "solar_system",
+      "inspectables": {
+        "C8_Sun": { "title": "The Sun (G-Type Star)", "desc": "Contains 99.8% of the Solar System's mass; nuclear fusion converts hydrogen to helium." },
+        "C8_Earth": { "title": "Earth (1.00 AU)", "desc": "Inside the Habitable Zone with liquid water, oxygen atmosphere, and 23.4° axial tilt causing seasons." },
+        "C8_HabitableZone": { "title": "Habitable (Goldilocks) Zone", "desc": "Orbital band where solar energy keeps water liquid on a rocky planet's surface." },
+        "C8_Jupiter": { "title": "Jupiter (5.20 AU)", "desc": "Largest planet (11.2× Earth radius); its huge gravity deflects many comets from the inner planets." },
+        "C8_Saturn": { "title": "Saturn & Rings (9.58 AU)", "desc": "Ring system made of billions of ice and rock particles orbiting in a thin disk." }
+      },
+      "quiz": [
+        { "topic": "Solar System", "difficulty": "Concept", "q": "Between which two planets does the main Asteroid Belt lie?", "options": ["Earth & Mars", "Mars & Jupiter", "Jupiter & Saturn", "Venus & Earth"], "answer": 1, "explain": "Thousands of rocky asteroids orbit between Mars and Jupiter." },
+        { "topic": "Kepler's Laws", "difficulty": "Concept", "q": "Why does Jupiter take nearly 12 Earth years to orbit the Sun once?", "options": ["It is heavier", "Its orbital radius is much larger (5.2 AU)", "It has more moons", "It has no tilt"], "answer": 1, "explain": "By Kepler's 3rd Law (T² ∝ a³), outer planets travel along larger orbits at lower speeds." },
+        { "topic": "Pressure", "difficulty": "Numerical", "q": "A force of 200 N acts on an area of 0.5 m². Calculate the Pressure.", "options": ["100 Pa", "200 Pa", "400 Pa", "1000 Pa"], "answer": 2, "explain": "P = F / A = 200 / 0.5 = 400 Pa." },
+        { "topic": "Pressure", "difficulty": "Application", "q": "Why do school bags have wide straps instead of thin strings?", "options": ["To look stylish", "To increase area and reduce pressure on shoulders", "To increase weight", "To increase friction"], "answer": 1, "explain": "Larger strap area distributes the force and lowers pressure (P = F/A)." },
+        { "topic": "Force", "difficulty": "Concept", "q": "Which of the following is a non-contact force?", "options": ["Muscular force", "Friction", "Electrostatic force", "Tension in a rope"], "answer": 2, "explain": "Electrostatic force acts between charged bodies even without physical contact." },
+        { "topic": "Friction", "difficulty": "Concept", "q": "Arrange Static, Sliding, and Rolling friction in DECREASING order of magnitude:", "options": ["Rolling > Sliding > Static", "Static > Sliding > Rolling", "Sliding > Static > Rolling", "All are equal"], "answer": 1, "explain": "It takes the most force to start motion (static) and the least to roll (rolling)." },
+        { "topic": "Friction", "difficulty": "Application", "q": "Why is fine powder sprinkled on a carrom board?", "options": ["To increase friction", "To reduce friction by smoothing irregularities", "To add weight", "To absorb sound"], "answer": 1, "explain": "Powder fills microscopic grooves, reducing interlocking and sliding friction." },
+        { "topic": "Sound", "difficulty": "Concept", "q": "What is the audible frequency range for a normal human ear?", "options": ["0 to 20 Hz", "20 Hz to 20,000 Hz", "20,000 Hz to 100,000 Hz", "100 Hz to 1,000 Hz"], "answer": 1, "explain": "Humans hear frequencies from 20 Hz (low pitch) up to 20 kHz (high pitch)." },
+        { "topic": "Sound", "difficulty": "Concept", "q": "The pitch (shrillness) of a sound is determined by its:", "options": ["Amplitude", "Frequency", "Speed", "Loudness"], "answer": 1, "explain": "Higher frequency vibrations produce a higher-pitched, shriller sound." },
+        { "topic": "Sound", "difficulty": "Numerical", "q": "An object vibrates 180 times in 3 seconds. What is its frequency?", "options": ["30 Hz", "60 Hz", "180 Hz", "540 Hz"], "answer": 1, "explain": "Frequency = Oscillations / Time = 180 / 3 = 60 Hz." },
+        { "topic": "Sound", "difficulty": "Application", "q": "Why can't two astronauts talk directly to each other on the Moon without radios?", "options": ["Too cold", "No air/medium on Moon for sound waves to travel", "Gravity is too low", "Echoes cancel speech"], "answer": 1, "explain": "Sound is a mechanical wave and cannot travel through vacuum." },
+        { "topic": "Light", "difficulty": "Numerical", "q": "If a light ray strikes a plane mirror at an angle of incidence of 35°, what is the angle of reflection?", "options": ["35°", "55°", "70°", "90°"], "answer": 0, "explain": "By the First Law of Reflection, ∠i = ∠r = 35°." },
+        { "topic": "Light", "difficulty": "Concept", "q": "How many images are formed when two plane mirrors are placed parallel facing each other?", "options": ["1", "2", "4", "Infinite"], "answer": 3, "explain": "Repeated back-and-forth reflections between parallel mirrors produce infinite images." },
+        { "topic": "Solar System", "difficulty": "Concept", "q": "Which planet is known as the 'Morning and Evening Star' despite not being a star?", "options": ["Mercury", "Mars", "Venus", "Saturn"], "answer": 2, "explain": "Venus shines brightly near sunrise or sunset due to its reflective cloud cover." },
+        { "topic": "Solar System", "difficulty": "Concept", "q": "Which planet rotates on its side with an extreme axial tilt of ~98°?", "options": ["Neptune", "Uranus", "Saturn", "Mars"], "answer": 1, "explain": "Uranus's 97.8° tilt makes it appear to roll around the Sun." }
+      ]
+    },
+    {
+      "id": "class9",
+      "gradeLabel": "Class 9",
+      "ncertBook": "NCERT Class 9 Science — Ch. 8, 9, 10, 11 & 12",
+      "chapterTitle": "Gravitation, Newton's Laws, Work, Energy & Sound",
+      "tagline": "Compare your weight & jump height across worlds, master Newton's laws, and explore buoyancy!",
+      "accentColor": "#14b8a6",
+      "modelUrl": "./assets/models/cbse_09_gravity_lab.glb",
+      "cameraPos": [0, 7.2, 16.5],
+      "cameraTarget": [0, 2.8, 0],
+      "formulas": [
+        { "label": "Gravitation", "expr": "F = G M₁ M₂ / r²" },
+        { "label": "Weight", "expr": "W = m × g (N)" },
+        { "label": "Newton 2nd Law", "expr": "F = m × a" },
+        { "label": "Kinetic Energy", "expr": "KE = ½ m v²" },
+        { "label": "Jump Height", "expr": "h = v₀² / (2g)" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 10: Universal Gravitation, Mass vs Weight & Jump Lab",
+          "body": "Every mass attracts every other mass with F = GM₁M₂/r². Mass (kg) is constant anywhere in the universe, whereas Weight W = mg changes with local gravity g. On the Moon (g = 1.62 m/s²), you weigh 1/6th as much and jump 6× higher!"
+        },
+        {
+          "title": "Ch. 8 & 9: Kinematics & Newton's Laws of Motion",
+          "body": "Three equations of uniform acceleration: v = u + at, s = ut + ½at², v² − u² = 2as. Newton's 1st Law defines inertia; 2nd Law gives F = ma (rate of change of momentum p = mv); 3rd Law states every action has an equal and opposite reaction."
+        },
+        {
+          "title": "Ch. 10: Thrust, Pressure & Archimedes' Principle",
+          "body": "When a body is immersed in a fluid, it experiences an upward buoyant force equal to the weight of the fluid displaced. Objects denser than water sink; less dense objects float!"
+        },
+        {
+          "title": "Ch. 11 & 12: Work, Energy, Power & Echo",
+          "body": "Work W = F·s cos θ (1 Joule = 1 N·m). Total mechanical energy (KE + PE = ½mv² + mgh) is conserved in free fall. Power P = W/t (Watt; 1 kWh = 3.6×10⁶ J). For a distinct echo in air (v = 344 m/s), minimum obstacle distance is 17.2 m."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Numerical: Free Fall & Moon Weight",
+        "given": "A stone is dropped from rest (u = 0) for t = 2 s under Earth's gravity g = 9.8 m/s².",
+        "formula": "s = ut + ½ g t²",
+        "steps": "s = 0 + ½ × 9.8 × (2)² = 4.9 × 4 = 19.6 m. Final speed v = u + gt = 19.6 m/s.",
+        "answer": "Distance = 19.6 m, Speed = 19.6 m/s"
+      },
+      "examTips": [
+        "Acceleration due to gravity g = GM/R² does NOT depend on the mass of the falling object—a feather and a hammer fall together in vacuum!",
+        "1 kWh (commercial 'unit' of electricity) = 3.6 × 10⁶ Joules.",
+        "Action and reaction forces in Newton's 3rd Law act on TWO DIFFERENT objects, so they never cancel each other!"
+      ],
+      "funFact": "In 1971, Apollo 15 astronaut David Scott dropped a falcon feather and a geological hammer together on the airless Moon—both hit the lunar dust at the exact same instant!",
+      "labType": "gravity_lab",
+      "inspectables": {
+        "C9_Tube_Moon": { "title": "Lunar Gravity Chamber (g = 1.62 m/s²)", "desc": "With 1/6th of Earth's gravity, a 60 kg person weighs only 97 N and jumps 3.03 m high!" },
+        "C9_Tube_Mars": { "title": "Martian Gravity Chamber (g = 3.72 m/s²)", "desc": "Mars has 38% of Earth's gravity—a 60 kg astronaut weighs 223 N and jumps 1.32 m." },
+        "C9_Tube_Earth": { "title": "Earth Baseline Chamber (g = 9.81 m/s²)", "desc": "Standard reference gravity: 60 kg mass weighs 589 N and jumps 0.50 m." },
+        "C9_Tube_Jupiter": { "title": "Jovian Gravity Chamber (g = 24.79 m/s²)", "desc": "2.53× Earth gravity! Weight surges to 1,487 N and jump height shrinks to 0.20 m." }
+      },
+      "quiz": [
+        { "topic": "Gravitation", "difficulty": "Concept", "q": "A student has a mass of 60 kg on Earth. What is their MASS on the Moon?", "options": ["10 kg", "60 kg", "97 kg", "360 kg"], "answer": 1, "explain": "Mass is the quantity of matter and remains constant everywhere in the universe." },
+        { "topic": "Gravitation", "difficulty": "Numerical", "q": "On Earth (g = 9.8 m/s²), what is the weight of a 10 kg backpack?", "options": ["10 N", "9.8 N", "98 N", "980 N"], "answer": 2, "explain": "W = m × g = 10 × 9.8 = 98 N." },
+        { "topic": "Gravitation", "difficulty": "Concept", "q": "If the distance r between two planets is doubled, the gravitational force between them becomes:", "options": ["Double", "Half", "One-fourth", "Four times"], "answer": 2, "explain": "By inverse-square law F ∝ 1/r², doubling r makes force 1/2² = 1/4." },
+        { "topic": "Free Fall", "difficulty": "Numerical", "q": "An object is dropped from rest and falls freely for 3 s (g = 10 m/s²). What is its speed?", "options": ["10 m/s", "20 m/s", "30 m/s", "45 m/s"], "answer": 2, "explain": "v = u + gt = 0 + 10 × 3 = 30 m/s." },
+        { "topic": "Motion", "difficulty": "Numerical", "q": "A car accelerates uniformly from 5 m/s to 15 m/s in 5 seconds. Find its acceleration.", "options": ["1 m/s²", "2 m/s²", "3 m/s²", "4 m/s²"], "answer": 1, "explain": "a = (v − u)/t = (15 − 5)/5 = 2 m/s²." },
+        { "topic": "Motion", "difficulty": "Concept", "q": "What does the area under a Velocity–Time graph represent?", "options": ["Acceleration", "Displacement / Distance", "Force", "Momentum"], "answer": 1, "explain": "Area = velocity × time = displacement." },
+        { "topic": "Laws of Motion", "difficulty": "Concept", "q": "Passengers fall forward when a moving bus stops suddenly due to:", "options": ["Inertia of motion", "Inertia of rest", "Gravity", "Centripetal force"], "answer": 0, "explain": "The upper body continues moving forward due to inertia of motion (Newton's 1st Law)." },
+        { "topic": "Laws of Motion", "difficulty": "Numerical", "q": "A force of 20 N acts on a 4 kg block. What is its acceleration?", "options": ["0.2 m/s²", "5 m/s²", "16 m/s²", "80 m/s²"], "answer": 1, "explain": "a = F / m = 20 / 4 = 5 m/s²." },
+        { "topic": "Momentum", "difficulty": "Numerical", "q": "What is the momentum of a 2 kg cricket ball moving at 12 m/s?", "options": ["6 kg·m/s", "14 kg·m/s", "24 kg·m/s", "144 kg·m/s"], "answer": 2, "explain": "Momentum p = m × v = 2 × 12 = 24 kg·m/s." },
+        { "topic": "Buoyancy", "difficulty": "Concept", "q": "Why does an iron ship float on water while a small iron nail sinks?", "options": ["Ships are painted", "Ship's hollow shape displaces a huge weight of water (buoyant force)", "Water is denser inside ships", "Gravity ignores ships"], "answer": 1, "explain": "By Archimedes' Principle, the hollow ship's average density is less than water." },
+        { "topic": "Work & Energy", "difficulty": "Numerical", "q": "A boy pushes a box with 50 N across 4 m in the direction of force. Work done is:", "options": ["12.5 J", "54 J", "200 J", "0 J"], "answer": 2, "explain": "W = F × s = 50 × 4 = 200 Joules." },
+        { "topic": "Work & Energy", "difficulty": "Numerical", "q": "What is the Kinetic Energy of a 4 kg object moving at 5 m/s?", "options": ["10 J", "20 J", "50 J", "100 J"], "answer": 2, "explain": "KE = ½ m v² = 0.5 × 4 × 25 = 50 J." },
+        { "topic": "Energy", "difficulty": "Numerical", "q": "Convert 1 kWh (1 commercial unit of electricity) into Joules:", "options": ["3.6 × 10³ J", "3.6 × 10⁵ J", "3.6 × 10⁶ J", "1,000 J"], "answer": 2, "explain": "1 kWh = 1,000 W × 3,600 s = 3.6 × 10⁶ J." },
+        { "topic": "Power", "difficulty": "Numerical", "q": "A machine does 600 J of work in 20 seconds. What is its Power?", "options": ["12 W", "30 W", "620 W", "12,000 W"], "answer": 1, "explain": "Power P = W / t = 600 / 20 = 30 Watts." },
+        { "topic": "Sound", "difficulty": "Application", "q": "What is the minimum distance from a wall to hear a distinct echo in air (v = 344 m/s)?", "options": ["8.6 m", "17.2 m", "34.4 m", "344 m"], "answer": 1, "explain": "Persistence of hearing is 0.1 s, so 2d = 344 × 0.1 = 34.4 m → d = 17.2 m." }
+      ]
+    },
+    {
+      "id": "class10",
+      "gradeLabel": "Class 10",
+      "ncertBook": "NCERT Class 10 Science — Ch. 10, 11, 12 & 13",
+      "chapterTitle": "Optics (Lenses & Prism), Electricity & Magnetism",
+      "tagline": "Bend rays with convex lenses, split white light in a prism, and solve Ohm's Law circuits!",
+      "accentColor": "#38bdf8",
+      "modelUrl": "./assets/models/cbse_10_optics_lens_prism.glb",
+      "cameraPos": [0, 3.6, 13.5],
+      "cameraTarget": [0, 0.2, 0],
+      "formulas": [
+        { "label": "Lens Formula", "expr": "1/f = 1/v − 1/u" },
+        { "label": "Mirror Formula", "expr": "1/f = 1/v + 1/u" },
+        { "label": "Power of Lens", "expr": "P = 1 / f(m) [Dioptre]" },
+        { "label": "Ohm's Law", "expr": "V = I × R" },
+        { "label": "Electric Power", "expr": "P = V·I = I²R" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 10: Refraction, Snell's Law & Convex/Concave Lenses",
+          "body": "Light bends when changing media because its speed changes (n = c/v). A convex lens converges parallel rays to a positive focus (+f); concave lenses diverge them (−f). Lens formula: 1/f = 1/v − 1/u, while Mirror formula uses a plus sign: 1/f = 1/v + 1/u."
+        },
+        {
+          "title": "Ch. 11: Prism Dispersion & Atmospheric Scattering",
+          "body": "A glass prism splits white light into VIBGYOR (Violet deviates most, Red least). Atmospheric scattering explains the blue sky (Rayleigh scattering of short blue waves) and reddish sunrises."
+        },
+        {
+          "title": "Ch. 12: Electricity, Ohm's Law & Resistor Networks",
+          "body": "Ohm's Law states V = IR. In Series, total resistance R_s = R₁ + R₂ (same current I). In Parallel (used in household wiring!), 1/R_p = 1/R₁ + 1/R₂ (same voltage V). Heating: H = I²Rt."
+        },
+        {
+          "title": "Ch. 13: Magnetic Effects & Fleming's Left-Hand Rule",
+          "body": "A current-carrying solenoid acts like a bar magnet. A current conductor in a magnetic field experiences force F = BIL (direction given by Fleming's Left-Hand Rule: Thumb = Force/Motion, Forefinger = Field, Center finger = Current)."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Board Numerical: Convex Lens Image",
+        "given": "An object is at u = −30 cm from a convex lens of focal length f = +20 cm.",
+        "formula": "1/f = 1/v − 1/u  ⇒  1/v = 1/f + 1/u",
+        "steps": "1/v = 1/20 + 1/(−30) = (3 − 2)/60 = 1/60 ⇒ v = +60 cm. Magnification m = v/u = 60/(−30) = −2.",
+        "answer": "Real, inverted image at +60 cm, 2× magnified."
+      },
+      "examTips": [
+        "Watch the sign convention! Object distance u is ALWAYS negative; f is positive for convex mirror/lens and negative for concave mirror/lens.",
+        "Myopia (near-sightedness) is corrected by a CONCAVE lens (−P); Hypermetropia (far-sightedness) is corrected by a CONVEX lens (+P).",
+        "Domestic circuits use PARALLEL wiring so every appliance gets full 220 V and one failure doesn't shut off the whole house."
+      ],
+      "funFact": "Optical fiber internet cables use Total Internal Reflection (TIR) to bounce laser pulses down hair-thin glass strands across entire oceans at ~200,000 km/s!",
+      "labType": "optics",
+      "inspectables": {
+        "C10_ConvexLens": { "title": "Biconvex Glass Lens", "desc": "Thicker at the center; refracts parallel rays to converge at the Principal Focus (F)." },
+        "C10_FocalPoint": { "title": "Principal Focus (F)", "desc": "Point where parallel rays meet; distance from lens center is focal length f = 1/P." },
+        "C10_GlassPrism": { "title": "Triangular Dispersive Prism", "desc": "Refracts different wavelengths at slightly different angles, spreading white light into VIBGYOR." },
+        "C10_LightPulse": { "title": "Incident Wavefront Packet", "desc": "Travels straight in air, slows down inside glass (n ≈ 1.5), and converges at Focus F." }
+      },
+      "quiz": [
+        { "topic": "Lenses", "difficulty": "Numerical", "q": "What is the Power of a convex lens with focal length f = +0.5 m?", "options": ["+0.5 D", "+2.0 D", "−2.0 D", "+5.0 D"], "answer": 1, "explain": "P = 1 / f(m) = 1 / 0.5 = +2.0 D." },
+        { "topic": "Dispersion", "difficulty": "Concept", "q": "In prism dispersion (VIBGYOR), which color bends the MOST?", "options": ["Red", "Yellow", "Green", "Violet"], "answer": 3, "explain": "Violet has the shortest wavelength in visible light and highest refractive index in glass." },
+        { "topic": "Optics", "difficulty": "Concept", "q": "By New Cartesian Sign Convention, object distance u is always taken as:", "options": ["Positive", "Negative", "Zero", "Infinite"], "answer": 1, "explain": "Object is placed on the left, opposite to incident light direction, so u < 0." },
+        { "topic": "Refraction", "difficulty": "Numerical", "q": "If the refractive index of glass is 1.5 and speed of light in vacuum is 3×10⁸ m/s, find speed in glass:", "options": ["1.5×10⁸ m/s", "2.0×10⁸ m/s", "3.0×10⁸ m/s", "4.5×10⁸ m/s"], "answer": 1, "explain": "v = c / n = (3×10⁸) / 1.5 = 2.0×10⁸ m/s." },
+        { "topic": "Human Eye", "difficulty": "Application", "q": "Which lens is prescribed to correct Myopia (short-sightedness)?", "options": ["Convex lens", "Concave lens", "Bifocal only", "Cylindrical lens"], "answer": 1, "explain": "A concave (diverging) lens pushes the focus back onto the retina." },
+        { "topic": "Human Eye", "difficulty": "Concept", "q": "Why does the clear sky appear blue during the day?", "options": ["Oceans reflect blue", "Atmosphere scatters shorter blue wavelengths more strongly", "Nitrogen is blue", "Ozone absorbs red"], "answer": 1, "explain": "Fine air particles scatter short-wavelength blue light in all directions (Rayleigh scattering)." },
+        { "topic": "Electricity", "difficulty": "Numerical", "q": "A 12 V battery drives a current of 3 A through a bulb. What is its resistance?", "options": ["3 Ω", "4 Ω", "9 Ω", "36 Ω"], "answer": 1, "explain": "By Ohm's Law, R = V / I = 12 / 3 = 4 Ω." },
+        { "topic": "Circuits", "difficulty": "Numerical", "q": "Two resistors of 6 Ω and 3 Ω are connected in PARALLEL. Equivalent resistance is:", "options": ["9 Ω", "4.5 Ω", "2 Ω", "1.5 Ω"], "answer": 2, "explain": "1/Rp = 1/6 + 1/3 = 3/6 = 1/2 ⇒ Rp = 2 Ω." },
+        { "topic": "Circuits", "difficulty": "Numerical", "q": "Three resistors of 2 Ω, 4 Ω, and 6 Ω in SERIES have total resistance:", "options": ["1.09 Ω", "4 Ω", "12 Ω", "48 Ω"], "answer": 2, "explain": "In series, resistances simply add: 2 + 4 + 6 = 12 Ω." },
+        { "topic": "Electric Power", "difficulty": "Numerical", "q": "An electric iron of 1,100 W operates on 220 V. What current does it draw?", "options": ["0.2 A", "5 A", "10 A", "22 A"], "answer": 1, "explain": "I = P / V = 1,100 / 220 = 5 A." },
+        { "topic": "Joule Heating", "difficulty": "Concept", "q": "If current through a resistor is doubled (keeping R and t constant), heat produced becomes:", "options": ["Half", "Double", "Four times", "Eight times"], "answer": 2, "explain": "By Joule's Law H = I²Rt, doubling I makes heat 2² = 4 times." },
+        { "topic": "Resistivity", "difficulty": "Concept", "q": "If a copper wire is stretched to double its length (and half area), its resistance:", "options": ["Halves", "Doubles", "Becomes 4×", "Stays same"], "answer": 2, "explain": "R = ρL/A; doubling L and halving A makes R increase 2 / 0.5 = 4 times." },
+        { "topic": "Magnetism", "difficulty": "Concept", "q": "Inside a long current-carrying solenoid, the magnetic field lines are:", "options": ["Circular", "Parallel straight lines (uniform)", "Zero", "Random"], "answer": 1, "explain": "Field lines inside a solenoid are parallel and equidistant, indicating a uniform magnetic field." },
+        { "topic": "Magnetism", "difficulty": "Concept", "q": "Which rule finds the direction of force on a current-carrying wire in a magnetic field?", "options": ["Right-hand thumb rule", "Fleming's Left-Hand Rule", "Snell's Law", "Ohm's Rule"], "answer": 1, "explain": "Fleming's Left-Hand Rule relates Magnetic Field (Forefinger), Current (Middle), and Force (Thumb)." },
+        { "topic": "Domestic Circuits", "difficulty": "Application", "q": "What is the standard frequency of AC mains supply in India?", "options": ["25 Hz", "50 Hz", "60 Hz", "220 Hz"], "answer": 1, "explain": "Indian household AC power operates at 220 V and 50 Hz." }
+      ]
+    },
+    {
+      "id": "class11",
+      "gradeLabel": "Class 11",
+      "ncertBook": "NCERT Class 11 Physics — Ch. 4, 5, 6, 8 & 12",
+      "chapterTitle": "Projectile Motion, Rotational Dynamics & Gravitation",
+      "tagline": "Launch parabolic trajectories, analyze torque & escape velocity, and design custom worlds!",
+      "accentColor": "#f59e0b",
+      "modelUrl": "./assets/models/cbse_11_projectile_motion.glb",
+      "cameraPos": [0, 4.8, 14.5],
+      "cameraTarget": [0, 1.8, 0],
+      "formulas": [
+        { "label": "Horizontal Range", "expr": "R = (u² sin 2θ) / g" },
+        { "label": "Max Height", "expr": "H = (u² sin² θ) / (2g)" },
+        { "label": "Time of Flight", "expr": "T = 2u sin θ / g" },
+        { "label": "Escape Velocity", "expr": "v_esc = √(2GM / R)" },
+        { "label": "Orbital Velocity", "expr": "v₀ = √(GM / R)" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 4: Motion in a Plane — Parabolic Projectile",
+          "body": "Horizontal velocity vₓ = u cos θ stays constant (zero horizontal acceleration), while vertical velocity v_y = u sin θ − gt changes under gravity. Maximum range occurs at θ = 45°, and complementary angles (θ, 90°−θ) yield identical range!"
+        },
+        {
+          "title": "Ch. 5 & 7: Circular Motion & Rotational Dynamics",
+          "body": "Centripetal force F_c = mv²/r keeps objects on curved paths. In rotation, Torque τ = r × F = Iα plays the role of force, Moment of Inertia I = Σmr² plays mass, and Angular Momentum L = Iω is conserved when external torque is zero."
+        },
+        {
+          "title": "Ch. 8: Kepler's Laws, Orbital & Escape Velocity",
+          "body": "Kepler's 2nd Law (equal areas in equal times) follows directly from conservation of angular momentum! Escape velocity v_esc = √(2gR) = √2 · v₀ (11.2 km/s on Earth vs orbital 7.9 km/s)."
+        },
+        {
+          "title": "Ch. 12 & 14: First Law of Thermodynamics & SHM",
+          "body": "First Law: ΔQ = ΔU + ΔW (conservation of thermal & mechanical energy). In Simple Harmonic Motion, restoring acceleration a = −ω²x, and maximum speed at mean position is v_max = ωA."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Numerical: Projectile Range & Height",
+        "given": "A ball is thrown at u = 20 m/s at θ = 30° (use g = 10 m/s²).",
+        "formula": "H = u² sin²θ / (2g),   R = u² sin(2θ) / g",
+        "steps": "sin 30° = 0.5 ⇒ H = (400 × 0.25)/20 = 5 m. sin 60° = 0.866 ⇒ R = (400 × 0.866)/10 = 34.64 m.",
+        "answer": "Max Height H = 5 m, Range R ≈ 34.64 m"
+      },
+      "examTips": [
+        "At the peak of projectile trajectory, velocity is NOT zero—only v_y = 0, while horizontal vₓ = u cos θ remains!",
+        "Escape velocity (11.2 km/s) does NOT depend on the mass of the rocket OR the launch angle!",
+        "Moment of inertia depends on mass distribution: a hollow ring (MR²) has twice the inertia of a solid disc (½MR²)."
+      ],
+      "funFact": "An ice skater spins dramatically faster when pulling her arms inward because her Moment of Inertia (I) drops, forcing Angular Velocity (ω) up to conserve L = Iω!",
+      "labType": "projectile",
+      "inspectables": {
+        "C11_Launcher": { "title": "Projectile Launch Platform", "desc": "Sets initial speed u and elevation angle θ; splits motion into independent X and Z axes." },
+        "C11_Projectile": { "title": "Parabolic Trajectory Body", "desc": "Under constant downward g, horizontal speed stays constant while vertical speed reverses." },
+        "C11_Arc45_seg14": { "title": "Optimal 45° Peak", "desc": "45° maximizes sin(2θ) = 1, giving the largest possible horizontal range R = u²/g." }
+      },
+      "quiz": [
+        { "topic": "Projectile", "difficulty": "Concept", "q": "At the highest point of a projectile's parabolic path, what is its vertical velocity v_y?", "options": ["Maximum", "Equal to u", "Zero", "Equal to g"], "answer": 2, "explain": "Vertical motion pauses at peak height (v_y = 0) while horizontal v_x = u cos θ continues." },
+        { "topic": "Projectile", "difficulty": "Concept", "q": "Which pair of launch angles gives the SAME horizontal range for the same speed u?", "options": ["20° and 50°", "30° and 60°", "45° and 90°", "15° and 45°"], "answer": 1, "explain": "Complementary angles (θ and 90°−θ) share the same value of sin(2θ)." },
+        { "topic": "Gravitation", "difficulty": "Concept", "q": "What is Earth's escape velocity?", "options": ["7.9 km/s", "9.8 km/s", "11.2 km/s", "29.8 km/s"], "answer": 2, "explain": "v_esc = √(2gR) ≈ 11.2 km/s." },
+        { "topic": "Projectile", "difficulty": "Numerical", "q": "A stone is thrown at 20 m/s at 45° (g = 10 m/s²). Find maximum horizontal range:", "options": ["20 m", "40 m", "80 m", "100 m"], "answer": 1, "explain": "R_max = u²/g = 400 / 10 = 40 m." },
+        { "topic": "Circular Motion", "difficulty": "Numerical", "q": "A 2 kg stone tied to a 1 m string rotates at 4 m/s. Centripetal force is:", "options": ["8 N", "16 N", "32 N", "64 N"], "answer": 2, "explain": "F_c = mv²/r = (2 × 16)/1 = 32 N." },
+        { "topic": "Collisions", "difficulty": "Concept", "q": "In an elastic collision between two bodies, which quantities are BOTH conserved?", "options": ["Only Kinetic Energy", "Only Momentum", "Both Momentum and Kinetic Energy", "Neither"], "answer": 2, "explain": "Elastic collisions conserve both total linear momentum and total kinetic energy." },
+        { "topic": "Rotation", "difficulty": "Concept", "q": "Kepler's 2nd Law (Law of Equal Areas) is a direct consequence of conservation of:", "options": ["Linear momentum", "Angular momentum", "Mechanical energy", "Mass"], "answer": 1, "explain": "Since solar gravity acts radially, torque is zero, keeping angular momentum L = mvr constant." },
+        { "topic": "Rotation", "difficulty": "Concept", "q": "Which has a LARGER Moment of Inertia for the same mass M and radius R about its axis?", "options": ["Solid sphere (2/5 MR²)", "Solid cylinder (1/2 MR²)", "Thin hollow ring (MR²)", "All equal"], "answer": 2, "explain": "In a thin ring, all mass sits at maximum distance R from the axis (I = MR²)." },
+        { "topic": "Gravitation", "difficulty": "Concept", "q": "How is escape velocity (v_esc) related to low-orbit satellite velocity (v₀)?", "options": ["v_esc = v₀", "v_esc = √2 · v₀", "v_esc = 2 v₀", "v_esc = v₀ / 2"], "answer": 1, "explain": "v_esc = √(2GM/R) = √2 × √(GM/R) = √2 · v₀." },
+        { "topic": "Gravitation", "difficulty": "Concept", "q": "Where is acceleration due to gravity (g) maximum on Earth's surface?", "options": ["At the Equator", "At the Poles", "At the center of Earth", "At 100 km altitude"], "answer": 1, "explain": "Earth's polar radius is slightly smaller and centrifugal effect is zero at the poles." },
+        { "topic": "Gravitation", "difficulty": "Numerical", "q": "A planet has twice Earth's mass and twice Earth's radius. Its surface gravity is:", "options": ["2g", "g", "g / 2", "4g"], "answer": 2, "explain": "g' = G(2M)/(2R)² = (2/4) GM/R² = g/2." },
+        { "topic": "Work & Power", "difficulty": "Numerical", "q": "A body of mass 5 kg is raised to height 10 m (g = 10 m/s²). Potential energy gained is:", "options": ["50 J", "250 J", "500 J", "5000 J"], "answer": 2, "explain": "PE = mgh = 5 × 10 × 10 = 500 J." },
+        { "topic": "Thermodynamics", "difficulty": "Concept", "q": "The First Law of Thermodynamics (ΔQ = ΔU + ΔW) is a statement of conservation of:", "options": ["Momentum", "Charge", "Energy", "Mass"], "answer": 2, "explain": "Heat added equals change in internal energy plus mechanical work done." },
+        { "topic": "Thermodynamics", "difficulty": "Numerical", "q": "If 500 J of heat is supplied and internal energy increases by 320 J, work done by the gas is:", "options": ["180 J", "320 J", "500 J", "820 J"], "answer": 0, "explain": "ΔW = ΔQ − ΔU = 500 − 320 = 180 J." },
+        { "topic": "SHM", "difficulty": "Concept", "q": "In Simple Harmonic Motion, acceleration is maximum at:", "options": ["Mean position", "Extreme positions", "Half-amplitude only", "Nowhere"], "answer": 1, "explain": "Since a = −ω²x, restoring acceleration is largest at maximum displacement x = ±A." }
+      ]
+    },
+    {
+      "id": "class12",
+      "gradeLabel": "Class 12",
+      "ncertBook": "NCERT Class 12 Physics — Ch. 1, 3, 6, 10 & 12",
+      "chapterTitle": "Bohr Atom, Wave Optics, Circuits & Black Holes",
+      "tagline": "Jump electrons across quantized shells to emit photons—or warp spacetime around a Black Hole!",
+      "accentColor": "#38bdf8",
+      "modelUrl": "./assets/models/cbse_12_bohr_atom.glb",
+      "altModelUrl": "./assets/models/cbse_12_black_hole.glb",
+      "cameraPos": [0, 5.2, 12.0],
+      "cameraTarget": [0, 0, 0],
+      "formulas": [
+        { "label": "Bohr Energy", "expr": "Eₙ = −13.6 / n² eV" },
+        { "label": "Bohr Radius", "expr": "rₙ = 0.53 × n² Å" },
+        { "label": "Photon Energy", "expr": "ΔE = hc / λ" },
+        { "label": "Fringe Width", "expr": "β = λD / d" },
+        { "label": "Schwarzschild", "expr": "R_s = 2GM / c²" }
+      ],
+      "concepts": [
+        {
+          "title": "Ch. 12: Bohr's Model of Hydrogen Atom",
+          "body": "Electrons revolve only in stable quantized orbits where angular momentum L = nh/(2π). Orbit radii grow as n² (rₙ = 0.53 n² Å) and energies are Eₙ = −13.6/n² eV. Transitions to n=1 emit UV (Lyman), to n=2 emit Visible (Balmer), and to n=3 emit IR (Paschen)."
+        },
+        {
+          "title": "Ch. 10 & 11: Wave Optics (YDSE) & Photoelectric Effect",
+          "body": "In Young's Double Slit Experiment, constructive interference forms bright fringes spaced by β = λD/d. Einstein's Photoelectric Equation (hν = φ₀ + K_max) proved light arrives in discrete energy packets (photons)!"
+        },
+        {
+          "title": "Ch. 1, 3 & 6: Electrostatics, Kirchhoff & Faraday EMI",
+          "body": "Coulomb's Law F = kq₁q₂/r²; Gauss's Law Φ = q_enc/ε₀. Kirchhoff's Junction Rule (ΣI = 0) conserves charge; Loop Rule (ΣV = 0) conserves energy. Faraday's Law ε = −dΦ_B/dt powers all electrical generators."
+        },
+        {
+          "title": "ASTRION Astrophysics Extension: Black Holes & Relativity",
+          "body": "Toggle to the Blender Black Hole simulation to explore Einstein's General Relativity: extreme mass curves spacetime into a deep well. Inside the Schwarzschild radius R_s = 2GM/c², escape velocity exceeds c, forming the Event Horizon."
+        }
+      ],
+      "solvedExample": {
+        "title": "CBSE Board Numerical: Balmer H-alpha Photon",
+        "given": "An electron in Hydrogen jumps from nᵢ = 3 to n_f = 2.",
+        "formula": "Eₙ = −13.6 / n² eV,   λ (nm) ≈ 1240 / ΔE(eV)",
+        "steps": "E₃ = −13.6/9 = −1.51 eV; E₂ = −13.6/4 = −3.40 eV. ΔE = 3.40 − 1.51 = 1.89 eV. λ ≈ 1240 / 1.89 = 656 nm.",
+        "answer": "ΔE = 1.89 eV, λ = 656 nm (Red H-alpha line)"
+      },
+      "examTips": [
+        "1 eV = 1.6 × 10⁻¹⁹ J. Quick board exam shortcut: hc ≈ 1240 eV·nm!",
+        "Stopping potential in the photoelectric effect depends ONLY on incident frequency (above threshold), NOT on light intensity!",
+        "Lenz's Law (the minus sign in ε = −dΦ/dt) is a direct consequence of conservation of energy."
+      ],
+      "funFact": "The Event Horizon Telescope imaged supermassive black hole M87* (6.5 billion solar masses)—its glowing golden accretion ring matches General Relativity's photon sphere prediction!",
+      "labType": "bohr_blackhole",
+      "inspectables": {
+        "C12_Nucleon_0": { "title": "Atomic Nucleus (Z = +1e)", "desc": "Positively charged core providing electrostatic Coulomb attraction for orbiting electrons." },
+        "C12_Orbit_n1": { "title": "Ground State Shell (n = 1)", "desc": "Radius 0.53 Å, Energy E₁ = −13.6 eV. Transitions ending here emit UV Lyman lines." },
+        "C12_Orbit_n2": { "title": "First Excited Shell (n = 2)", "desc": "Radius 2.12 Å, Energy E₂ = −3.4 eV. Transitions ending here emit visible Balmer light!" },
+        "C12_EmittedPhoton": { "title": "Emitted Photon (ΔE = hν)", "desc": "Packet of electromagnetic energy released when an electron drops to a lower shell." },
+        "C12_EventHorizon": { "title": "Event Horizon (R_s = 2GM/c²)", "desc": "One-way spacetime boundary where escape velocity equals the speed of light c." },
+        "C12_AccretionDisk": { "title": "Relativistic Accretion Disk", "desc": "Superheated plasma spiraling inward, radiating intense X-rays and visible glow." },
+        "C12_SpacetimeGrid": { "title": "Curved Spacetime Manifold", "desc": "Visualizes Einstein's General Relativity: mass tells spacetime how to curve!" }
+      },
+      "quiz": [
+        { "topic": "Bohr Atom", "difficulty": "Numerical", "q": "What is the energy of an electron in the first excited state (n = 2) of Hydrogen?", "options": ["−13.6 eV", "−6.8 eV", "−3.4 eV", "−1.51 eV"], "answer": 2, "explain": "E₂ = −13.6 / 2² = −3.4 eV." },
+        { "topic": "Spectra", "difficulty": "Concept", "q": "Transitions ending at n = 2 in Hydrogen belong to which spectral series?", "options": ["Lyman (UV)", "Balmer (Visible)", "Paschen (IR)", "Brackett (IR)"], "answer": 1, "explain": "The Balmer series (n_f = 2) produces visible spectral lines." },
+        { "topic": "Relativity", "difficulty": "Concept", "q": "Inside the Event Horizon (r < R_s) of a Black Hole, the escape velocity:", "options": ["Drops to zero", "Equals 11.2 km/s", "Exceeds speed of light c", "Becomes negative"], "answer": 2, "explain": "Inside R_s = 2GM/c², escape velocity exceeds c so not even light escapes." },
+        { "topic": "Bohr Atom", "difficulty": "Concept", "q": "If the radius of the first Bohr orbit (n=1) is r₀, the radius of the n = 3 orbit is:", "options": ["3 r₀", "6 r₀", "9 r₀", "r₀ / 9"], "answer": 2, "explain": "Bohr radius scales as n²: r₃ = 3² r₀ = 9 r₀." },
+        { "topic": "Photoelectric", "difficulty": "Concept", "q": "Kinetic energy of emitted photoelectrons depends directly on the incident light's:", "options": ["Intensity", "Frequency (above threshold)", "Beam width", "Duration"], "answer": 1, "explain": "By Einstein's equation K_max = hν − φ₀, higher frequency increases maximum kinetic energy." },
+        { "topic": "Wave Optics", "difficulty": "Numerical", "q": "In Young's Double Slit Experiment, if slit separation d is halved, fringe width β:", "options": ["Halves", "Doubles", "Quadruples", "Unchanged"], "answer": 1, "explain": "Fringe width β = λD/d is inversely proportional to d." },
+        { "topic": "Wave Optics", "difficulty": "Concept", "q": "Which phenomenon proves that light waves are TRANSVERSE in nature?", "options": ["Interference", "Diffraction", "Polarization", "Refraction"], "answer": 2, "explain": "Only transverse waves can be polarized (longitudinal sound waves cannot)." },
+        { "topic": "Electrostatics", "difficulty": "Numerical", "q": "Two identical charges separated by distance r repel with force F. If distance is halved, new force is:", "options": ["F / 4", "2F", "4F", "16F"], "answer": 2, "explain": "By Coulomb's Law F ∝ 1/r², halving r gives 1/(0.5)² = 4F." },
+        { "topic": "Capacitors", "difficulty": "Numerical", "q": "Two 6 μF capacitors are connected in SERIES. Equivalent capacitance is:", "options": ["12 μF", "6 μF", "3 μF", "1.5 μF"], "answer": 2, "explain": "In series, 1/C = 1/6 + 1/6 = 2/6 ⇒ C = 3 μF." },
+        { "topic": "Kirchhoff Laws", "difficulty": "Concept", "q": "Kirchhoff's Loop Rule (ΣV = 0) is based on conservation of:", "options": ["Charge", "Momentum", "Energy", "Mass"], "answer": 2, "explain": "The net potential energy change around a closed circuit loop is zero (energy conservation)." },
+        { "topic": "EMI", "difficulty": "Concept", "q": "Lenz's Law gives the polarity of induced EMF and is a consequence of conservation of:", "options": ["Charge", "Energy", "Angular momentum", "Flux"], "answer": 1, "explain": "Opposing the flux change requires mechanical work, which converts into electrical energy." },
+        { "topic": "AC Circuits", "difficulty": "Numerical", "q": "If peak AC voltage V₀ is 311 V, what is the approximate RMS voltage?", "options": ["110 V", "220 V", "311 V", "440 V"], "answer": 1, "explain": "V_rms = V₀ / √2 ≈ 311 / 1.414 ≈ 220 V." },
+        { "topic": "Nuclei", "difficulty": "Concept", "q": "Nuclear fusion in the Sun combines Hydrogen nuclei into Helium, releasing energy due to:", "options": ["Chemical burning", "Mass defect (ΔE = Δmc²)", "Electrostatic friction", "Gravity loss"], "answer": 1, "explain": "The Helium nucleus has slightly less mass than 4 protons; Δm converts to energy via E = mc²." },
+        { "topic": "Semiconductors", "difficulty": "Concept", "q": "Doping pure Silicon with Phosphorus (pentavalent) creates which semiconductor?", "options": ["p-type", "n-type", "Insulator", "Superconductor"], "answer": 1, "explain": "Pentavalent atoms donate extra free electrons, creating an n-type semiconductor." },
+        { "topic": "EM Waves", "difficulty": "Concept", "q": "Which electromagnetic wave has the SHORTEST wavelength (highest energy)?", "options": ["Radio waves", "Microwaves", "X-rays", "Gamma rays"], "answer": 3, "explain": "Gamma rays sit at the top of the EM spectrum with wavelengths < 0.01 nm." }
+      ]
+    }
+  ],
+  "planets": [
+    { "name": "Mercury", "au": 0.39, "radiusRe": 0.38, "g": 3.70, "temp": "440 K", "period": "88 days", "moons": 0, "fact": "Smallest planet with extreme day/night temperature swings." },
+    { "name": "Venus", "au": 0.72, "radiusRe": 0.95, "g": 8.87, "temp": "737 K", "period": "225 days", "moons": 0, "fact": "Thick CO₂ greenhouse atmosphere makes it the hottest planet." },
+    { "name": "Earth", "au": 1.00, "radiusRe": 1.00, "g": 9.81, "temp": "288 K", "period": "365 days", "moons": 1, "fact": "Located in the Habitable Zone with liquid water and 23.4° axial tilt." },
+    { "name": "Mars", "au": 1.52, "radiusRe": 0.53, "g": 3.72, "temp": "210 K", "period": "687 days", "moons": 2, "fact": "Red iron-oxide surface; home to Olympus Mons, tallest volcano in the Solar System." },
+    { "name": "Jupiter", "au": 5.20, "radiusRe": 11.20, "g": 24.79, "temp": "165 K", "period": "11.9 yrs", "moons": 95, "fact": "Largest planet; massive gravity (2.5× Earth) and the Great Red Spot storm." },
+    { "name": "Saturn", "au": 9.58, "radiusRe": 9.45, "g": 10.44, "temp": "134 K", "period": "29.5 yrs", "moons": 146, "fact": "Famous icy ring system; density is lower than liquid water!" },
+    { "name": "Uranus", "au": 19.20, "radiusRe": 4.01, "g": 8.69, "temp": "76 K", "period": "84 yrs", "moons": 28, "fact": "Ice giant tilted 97.8° sideways—it rolls around the Sun!" },
+    { "name": "Neptune", "au": 30.10, "radiusRe": 3.88, "g": 11.15, "temp": "72 K", "period": "165 yrs", "moons": 16, "fact": "Supersonic methane winds reaching 2,100 km/h." }
+  ],
+  "assistantQA": [
+    { "keywords": ["eclipse", "month", "tilt", "lunar", "solar"], "question": "Why doesn't an eclipse happen every month?", "answer": "The Moon's orbit is tilted by ~5.1° relative to Earth's orbital plane. Most months its shadow misses Earth; eclipses happen only when New/Full Moon aligns at an orbital node (syzygy)." },
+    { "keywords": ["weight", "mass", "moon", "gravity", "jump"], "question": "Why is weight lower on the Moon if mass stays the same?", "answer": "Mass (kg) measures matter and is constant everywhere. Weight W = mg depends on gravity g. Moon's g (1.62 m/s²) is ~1/6th of Earth's (9.81 m/s²), so your weight drops 6× and you jump 6× higher!" },
+    { "keywords": ["pendulum", "mass", "length", "time period"], "question": "Does a heavier pendulum bob swing faster?", "answer": "No! By T = 2π√(L/g), the time period depends ONLY on string length L and gravity g—not on bob mass." },
+    { "keywords": ["45", "projectile", "range", "angle"], "question": "Why does 45° give maximum projectile range?", "answer": "In R = (u² sin 2θ)/g, sin(2θ) peaks at 1 when 2θ = 90°, i.e., θ = 45°. Complementary angles like 30° and 60° also give equal range!" },
+    { "keywords": ["black hole", "event horizon", "escape", "light"], "question": "Why can't light escape a black hole?", "answer": "Inside the Schwarzschild radius R_s = 2GM/c², spacetime curves so steeply that escape velocity exceeds the speed of light c." },
+    { "keywords": ["prism", "rainbow", "violet", "red", "dispersion"], "question": "Why does white light split into VIBGYOR in a prism?", "answer": "Glass slows down shorter-wavelength Violet light more than Red light, bending each color by a slightly different angle." },
+    { "keywords": ["ohm", "series", "parallel", "circuit", "voltage"], "question": "Why is house wiring done in Parallel instead of Series?", "answer": "In parallel circuits, every appliance receives full 220 V independently and turning off one switch doesn't cut power to other rooms." },
+    { "keywords": ["echo", "sound", "17.2", "vacuum"], "question": "Why is 17.2 m needed to hear an echo?", "answer": "The human brain retains sound for 0.1 s. At 344 m/s, sound travels 34.4 m round-trip in 0.1 s, requiring at least 17.2 m to the wall." },
+    { "keywords": ["magnet", "repulsion", "poles"], "question": "Why is repulsion the surest test for a magnet?", "answer": "A magnet can attract both an opposite pole and plain iron, but only another magnet can repel a magnet's like pole." },
+    { "keywords": ["bohr", "balmer", "lyman", "photon", "hydrogen"], "question": "How do Hydrogen atoms emit colored light?", "answer": "When an electron drops from a higher orbit (nᵢ) to n = 2 (Balmer series), it emits a visible photon of energy ΔE = 13.6(1/4 − 1/nᵢ²) eV!" }
+  ]
+}
